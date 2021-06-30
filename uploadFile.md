@@ -12,7 +12,8 @@ response = uploadFile(
     description="file description",
     password="password-to-access-file",
     tags="tags,separated,by,commas",
-    expire=956188800 # unix timestamp
+    expire=956188800, # unix timestamp
+    server="store"
 )
 ```
 
