@@ -1,6 +1,8 @@
 ## Description
 
-Upload a file to GoFile.
+Upload a file to the website.
+
+If you specify a `folderId`, the file will be added to that folder.
 
 ## Usage
 
