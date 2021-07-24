@@ -2,8 +2,6 @@
 
 Upload a file to the website.
 
-If you specify a `folderId`, the file will be added to that folder.
-
 ## Usage
 
 ```py
@@ -80,7 +78,7 @@ Not applicable if you specify a folderId.
 ### server `string`
 
 If valid, will set the server to upload to.
-If not used, will pick the best server.
+If not specified, the server will be picked automatically.
 
 ## Examples
 
@@ -89,6 +87,7 @@ import gofile
 response = gofile.uploadFile(file="/home/user/downloads/file.txt", server="store7")
 print(response["downloadPage"])
 ```
+
 ```py
 from gofile import uploadFile
 print(
