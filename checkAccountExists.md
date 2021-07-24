@@ -18,7 +18,7 @@ Response:
 
 ## Parameters
 
-### token `str` `required`
+### token `string` `required`
 
 The access token of an account. Can be retrieved from the profile page.
 
